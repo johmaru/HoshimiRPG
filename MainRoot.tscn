@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dmcapij8of6n1"]
+
+[ext_resource type="Script" uid="uid://ca82cxhnnu8b8" path="res://MainRoot.cs" id="1_qe7h0"]
+
+[node name="MainRoot" type="Control" unique_id=2039159629]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qe7h0")

@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://dlat62123jo05"]
+
+[ext_resource type="Script" uid="uid://0ipj8gm8vxoy" path="res://Scenes/SettingUi.cs" id="1_qxp2j"]
+
+[node name="SettingUi" type="Control" unique_id=1776306893]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qxp2j")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1082860815]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=1005469425]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/CenterContainer" unique_id=1068484799]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer/CenterContainer/PanelContainer" unique_id=1079382334]
+layout_mode = 2
+tab_alignment = 1
+current_tab = 0
+
+[node name="ビデオ" type="Control" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer" unique_id=1951819835]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ" unique_id=1780006211]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -45.5
+offset_top = -11.5
+offset_right = 45.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer" unique_id=1734240945]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer" unique_id=1214531201]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer" unique_id=98899251]
+layout_mode = 2
+text = "幅"
+
+[node name="WidthTextEdit" type="LineEdit" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1017093279]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1848388075]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1001863945]
+layout_mode = 2
+text = "高さ"
+
+[node name="HeightTextEdit" type="LineEdit" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer" unique_id=286657290]
+layout_mode = 2
+
+[node name="オーディオ" type="Control" parent="VBoxContainer/CenterContainer/PanelContainer/TabContainer" unique_id=1340858192]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Control" type="Control" parent="VBoxContainer" unique_id=1830225181]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=2112180196]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=909218653]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "戻る"
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=894208635]
+layout_mode = 2
+text = "適用
+"
+
+[connection signal="ready" from="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer/WidthTextEdit" to="." method="_on_width_text_edit_ready" binds= [NodePath("VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer/WidthTextEdit")]]
+[connection signal="ready" from="VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer/HeightTextEdit" to="." method="_on_height_text_edit_ready" binds= [NodePath("VBoxContainer/CenterContainer/PanelContainer/TabContainer/ビデオ/MarginContainer/VBoxContainer/HBoxContainer/HeightTextEdit")]]
+[connection signal="button_up" from="VBoxContainer/HBoxContainer/Button" to="." method="_on_button_button_up"]
